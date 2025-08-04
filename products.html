@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Online Sales Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <div class="sidebar bg-indigo-800 text-white w-64 flex-shrink-0 flex flex-col">
+            <div class="p-4 flex items-center justify-between border-b border-indigo-700">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-chart-line text-xl"></i>
+                    <span class="nav-text text-xl font-bold">Sales Analytics</span>
+                </div>
+                <button id="toggleSidebar" class="text-white focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="flex-grow overflow-y-auto">
+                <nav class="p-4">
+                    <div class="mb-6">
+                        <h3 class="nav-text text-xs uppercase font-semibold text-indigo-300 mb-3">Main</h3>
+                        <ul>
+                            <li class="mb-2">
+                                <a href="index.html" class="flex items-center space-x-3 p-2 rounded-lg hover:bg-indigo-700 text-indigo-100 hover:text-white">
+                                    <i class="fas fa-home"></i>
+                                    <span class="nav-text">Dashboard</span>
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#" class="flex items-center space-x-3 p-2 rounded-lg hover:bg-indigo-700 text-indigo-100 hover:text-white">
+                                    <i class="fas fa-chart-pie"></i>
+                                    <span class="nav-text">Analytics</span>
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="products.html" class="flex items-center space-x-3 p-2 rounded-lg bg-indigo-700 text-white">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span class="nav-text">Products</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="nav-text text-xs uppercase font-semibold text-indigo-300 mb-3">Reports</h3>
+                        <ul>
+                            <li class="mb-2">
+                                <a href="#" class="flex items-center space-x-3 p-2 rounded-lg hover:bg-indigo-700 text-indigo-100 hover:text-white">
+                                    <i class="fas fa-file-alt"></i>
+                                    <span class="nav-text">Monthly</span>
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="excel-export.html" class="flex items-center space-x-3 p-2 rounded-lg hover:bg-indigo-700 text-indigo-100 hover:text-white">
+                                    <i class="fas fa-file-excel"></i>
+                                    <span class="nav-text">Excel Export</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="nav-text text-xs uppercase font-semibold text-indigo-300 mb-3">Settings</h3>
+                        <ul>
+                            <li class="mb-2">
+                                <a href="#" class="flex items-center space-x-3 p-2 rounded-lg hover:bg-indigo-700 text-indigo-100 hover:text-white">
+                                    <i class="fas fa-cog"></i>
+                                    <span class="nav-text">Preferences</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="p-4 border-t border-indigo-700">
+                <div class="flex items-center space-x-3">
+                    <img src="https://media.licdn.com/dms/image/v2/D4D03AQF-xGy2d_8TZQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718866679482?e=1756944000&v=beta&t=p9DQokkvY1SUltOeqd8Uv111V64UgPByytsdZxIKH6Q" alt="User" class="w-8 h-8 rounded-full">
+                    <div class="nav-text">
+                        <p class="text-sm font-medium">Shahid Khan</p>
+                        <p class="text-xs text-indigo-300">Data Analyst</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content flex-1 overflow-auto">
+            <!-- Top Navigation -->
+            <header class="bg-white shadow-sm">
+                <div class="flex items-center justify-between p-4">
+                    <h1 class="text-2xl font-bold text-gray-800">Products</h1>
+                    <div class="flex items-center space-x-4">
+                        <div class="relative">
+                            <button class="p-2 rounded-full hover:bg-gray-100">
+                                <i class="fas fa-bell text-gray-600"></i>
+                                <span class="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
+                            </button>
+                        </div>
+                        <div class="dropdown relative">
+                            <button class="flex items-center space-x-2 focus:outline-none">
+                                <span class="text-sm font-medium">Settings</span>
+                                <i class="fas fa-chevron-down text-xs"></i>
+                            </button>
+                            <div class="dropdown-content right-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1">
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Profile</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Settings</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Log out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Products Grid -->
+            <main class="p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Product Card Example -->
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="Laptop" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">UltraBook Pro 15</h2>
+                        <p class="text-gray-500 mb-4">A high-performance laptop for professionals and creators. 16GB RAM, 1TB SSD.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$1,299</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Headphones" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">Noise Cancelling Headphones</h2>
+                        <p class="text-gray-500 mb-4">Experience immersive sound with active noise cancellation and 30-hour battery life.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$249</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=400&q=80" alt="Smartphone" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">Smartphone X12</h2>
+                        <p class="text-gray-500 mb-4">Flagship smartphone with stunning display, triple camera, and fast charging.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$899</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Coffee Maker" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">Deluxe Coffee Maker</h2>
+                        <p class="text-gray-500 mb-4">Brew the perfect cup every time with programmable settings and thermal carafe.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$179</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1519985176271-adb1088fa94c?auto=format&fit=crop&w=400&q=80" alt="Camera" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">Mirrorless Camera Z5</h2>
+                        <p class="text-gray-500 mb-4">Capture stunning photos and 4K video with this lightweight mirrorless camera.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$1,099</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6 flex flex-col card-hover">
+                        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=400&q=80" alt="Smartwatch" class="w-full h-40 object-cover rounded mb-4">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-2">Smartwatch Fit 2</h2>
+                        <p class="text-gray-500 mb-4">Track your fitness, heart rate, and notifications with a stylish smartwatch.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-indigo-700 font-bold text-xl">$199</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
